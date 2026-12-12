@@ -1,18 +1,24 @@
 # Catherine Muigai
 
-**Junior data analyst · Excel, SQL, Python**
+**Junior data analyst · Reporting · Data operations**
 
-I’m a Computer Information Systems graduate interested in finance, reporting and support operations. My portfolio focuses on questions a team can act on, with the source data, checks and limits of each analysis documented along the way.
+I’m a Computer Information Systems graduate in Kenya. I use Excel, SQL, and Python to clean and check records, reconcile totals, and turn exceptions into a queue someone can work through.
 
-## Selected work
+## Start here
+
+| If you want to see… | Start with… |
+| --- | --- |
+| **SQL and Python reconciliation** | [Retail Cancellation Audit](https://github.com/CatherineMuigai/retail-returns-audit/blob/main/reports/audit.md): £26,670.88 in credits the matching rules left unresolved, with a ranked review queue. |
+| **Excel and records quality** | [Loan File Quality](https://github.com/CatherineMuigai/loan-file-quality): 26 of 80 fictional files flagged for follow-up in a filterable workbook. |
+| **Support reporting and handovers** | [ISP Support Operations](https://github.com/CatherineMuigai/isp-support-ops/blob/main/sample/shift-report.md): a simulated shift report that separates technical ownership from the next customer update. |
+
+## Data analysis case studies
 
 ### [Retail Cancellation Audit](https://github.com/CatherineMuigai/retail-returns-audit)
 
 **Python · SQLite · Finance operations**
 
 Which cancellation credits should a reviewer look at first? The audit processes 145,453 invoice lines and surfaces **£26,670.88** in credits left unresolved by the matching rules. Two fee entries account for just over half of that balance. [Read the audit brief](https://github.com/CatherineMuigai/retail-returns-audit/blob/main/reports/audit.md)
-
-![Unresolved credit amounts by reason in the November 2011 audit](https://raw.githubusercontent.com/CatherineMuigai/retail-returns-audit/main/reports/credit-exceptions.svg)
 
 ### [Kenya Electricity Mix](https://github.com/CatherineMuigai/kenya-electricity-mix)
 
@@ -32,3 +38,5 @@ Why did the share of problem loans fall when their balance hardly changed? The c
 - **Python and Streamlit.** Kenya’s headline inflation and 13 spending divisions, with an example of why published rounding matters. [Kenya Inflation Tracker](https://github.com/CatherineMuigai/kenya-inflation-tracker)
 - **Support operations and SQL.** A simulated ISP case on restoration, ticket closure and overdue promises to customers. [ISP Support Operations](https://github.com/CatherineMuigai/isp-support-ops)
 - **Excel and loan intake.** Workbook checks for missing documents, inconsistent dates and duplicate references using fictional records. [Loan File Quality](https://github.com/CatherineMuigai/loan-file-quality)
+
+[Connect on LinkedIn](https://www.linkedin.com/in/catherine-m-3363943b5/)
