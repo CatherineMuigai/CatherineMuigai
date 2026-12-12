@@ -4,7 +4,7 @@
 
 I’m a Computer Information Systems graduate in Kenya. I use Excel, SQL, and Python to clean and check records, reconcile totals, and turn exceptions into a queue someone can work through.
 
-[Portfolio website](https://catherine-muigai-data.toastylapel8.chatgpt.site) · [Live Kenya Inflation Tracker](https://cate-kenya-inflation.streamlit.app/)
+[Portfolio website](https://catherinemuigai.github.io/) · [Live Kenya Inflation Tracker](https://cate-kenya-inflation.streamlit.app/)
 
 ## Start here
 
