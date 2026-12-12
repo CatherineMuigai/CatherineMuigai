@@ -10,6 +10,7 @@ I’m a Computer Information Systems graduate in Kenya. I use Excel, SQL, and Py
 
 | If you want to see… | Start with… |
 | --- | --- |
+| **Interactive analysis in Python** | [Soko Ledger](https://cate-soko-ledger.streamlit.app/): compare Kenyan market baskets with transport costs using historical WFP observations or your own quotes. [Source code](https://github.com/CatherineMuigai/soko-ledger) |
 | **SQL and Python reconciliation** | [Retail Cancellation Audit](https://github.com/CatherineMuigai/retail-returns-audit/blob/main/reports/audit.md): £26,670.88 in credits the matching rules left unresolved, with a ranked review queue. |
 | **Excel and records quality** | [Loan File Quality](https://github.com/CatherineMuigai/loan-file-quality): 26 of 80 fictional files flagged for follow-up in a filterable workbook. |
 | **Support reporting and handovers** | [ISP Support Operations](https://github.com/CatherineMuigai/isp-support-ops/blob/main/sample/shift-report.md): a simulated shift report that separates technical ownership from the next customer update. |
