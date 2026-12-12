@@ -1,8 +1,10 @@
 # Catherine Muigai
 
-**Junior data analyst · Reporting · Data operations**
+**Data analysis · Reporting · Data operations**
 
 I’m a Computer Information Systems graduate in Kenya. I use Excel, SQL, and Python to clean and check records, reconcile totals, and turn exceptions into a queue someone can work through.
+
+[Portfolio website](https://catherine-muigai-data.toastylapel8.chatgpt.site) · [Live Kenya Inflation Tracker](https://cate-kenya-inflation.streamlit.app/)
 
 ## Start here
 
@@ -13,12 +15,6 @@ I’m a Computer Information Systems graduate in Kenya. I use Excel, SQL, and Py
 | **Support reporting and handovers** | [ISP Support Operations](https://github.com/CatherineMuigai/isp-support-ops/blob/main/sample/shift-report.md): a simulated shift report that separates technical ownership from the next customer update. |
 
 ## Data analysis case studies
-
-### [Retail Cancellation Audit](https://github.com/CatherineMuigai/retail-returns-audit)
-
-**Python · SQLite · Finance operations**
-
-Which cancellation credits should a reviewer look at first? The audit processes 145,453 invoice lines and surfaces **£26,670.88** in credits left unresolved by the matching rules. Two fee entries account for just over half of that balance. [Read the audit brief](https://github.com/CatherineMuigai/retail-returns-audit/blob/main/reports/audit.md)
 
 ### [Kenya Electricity Mix](https://github.com/CatherineMuigai/kenya-electricity-mix)
 
@@ -37,6 +33,5 @@ Why did the share of problem loans fall when their balance hardly changed? The c
 - **Excel and retail reporting.** An editable workbook that reconciles category changes to the published total. [Great Britain Online Retail Sales](https://github.com/CatherineMuigai/great-britain-online-retail-sales)
 - **Python and Streamlit.** Kenya’s headline inflation and 13 spending divisions, with an example of why published rounding matters. [Kenya Inflation Tracker](https://github.com/CatherineMuigai/kenya-inflation-tracker)
 - **Support operations and SQL.** A simulated ISP case on restoration, ticket closure and overdue promises to customers. [ISP Support Operations](https://github.com/CatherineMuigai/isp-support-ops)
-- **Excel and loan intake.** Workbook checks for missing documents, inconsistent dates and duplicate references using fictional records. [Loan File Quality](https://github.com/CatherineMuigai/loan-file-quality)
 
 [Connect on LinkedIn](https://www.linkedin.com/in/catherine-m-3363943b5/)
