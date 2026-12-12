@@ -1,38 +1,25 @@
 # Catherine Muigai
 
-**Data analysis · Reporting · Data operations**
+**Data analysis · Reporting · Data operations · Kenya**
 
-I’m a Computer Information Systems graduate in Kenya. I use Excel, SQL, and Python to clean and check records, reconcile totals, and turn exceptions into a queue someone can work through.
+I studied Computer Information Systems at Kenya Methodist University. I use Excel, SQL, and Python to check records against the source, reconcile totals, and show what needs follow-up.
 
-[Portfolio website](https://catherinemuigai.github.io/) · [Live Kenya Inflation Tracker](https://cate-kenya-inflation.streamlit.app/)
+[Portfolio website](https://catherinemuigai.github.io/) · [LinkedIn](https://www.linkedin.com/in/catherine-m-3363943b5/)
 
-## Start here
+## Start with these
 
-| If you want to see… | Start with… |
+| Project | What to look for |
 | --- | --- |
-| **Interactive analysis in Python** | [Soko Ledger](https://cate-soko-ledger.streamlit.app/): compare Kenyan market baskets with transport costs using historical WFP observations or your own quotes. [Source code](https://github.com/CatherineMuigai/soko-ledger) |
-| **SQL and Python reconciliation** | [Retail Cancellation Audit](https://github.com/CatherineMuigai/retail-returns-audit/blob/main/reports/audit.md): £26,670.88 in credits the matching rules left unresolved, with a ranked review queue. |
-| **Excel and records quality** | [Loan File Quality](https://github.com/CatherineMuigai/loan-file-quality): 26 of 80 fictional files flagged for follow-up in a filterable workbook. |
-| **Support reporting and handovers** | [ISP Support Operations](https://github.com/CatherineMuigai/isp-support-ops/blob/main/sample/shift-report.md): a simulated shift report that separates technical ownership from the next customer update. |
+| [Soko Ledger demo](https://cate-soko-ledger.streamlit.app/) · [Code and data notes](https://github.com/CatherineMuigai/soko-ledger) | Why the cheaper Kenyan market basket can lose after transport. Uses a historical WFP snapshot or quotes you enter. |
+| [Retail Cancellation Audit](https://github.com/CatherineMuigai/retail-returns-audit/blob/main/reports/audit.md) | A SQL and Python review queue for £26,670.88 of historical credits that the matching rules couldn’t resolve. |
+| [Loan File Quality](https://github.com/CatherineMuigai/loan-file-quality) | An Excel workbook that flags 26 of 80 fictional files and shows the reviewer what to check first. |
+| [Kenya Inflation Tracker demo](https://cate-kenya-inflation.streamlit.app/) · [Method and code](https://github.com/CatherineMuigai/kenya-inflation-tracker) | A KNBS snapshot with 13 spending categories, plus a real example of how published rounding changes a calculation. |
 
-## Data analysis case studies
+## More case studies
 
-### [Kenya Electricity Mix](https://github.com/CatherineMuigai/kenya-electricity-mix)
+- [ISP Support Operations](https://github.com/CatherineMuigai/isp-support-ops/blob/main/sample/shift-report.md): a simulated shift handover that tracks overdue updates separately from technical ownership.
+- [Kenya Electricity Mix](https://github.com/CatherineMuigai/kenya-electricity-mix/blob/main/reports/brief.md): why the share of total electricity demand met by net imports differs from their share of demand growth.
+- [Kenya Bank Loan Quality](https://github.com/CatherineMuigai/kenya-bank-loan-quality/blob/main/analysis/credit-quality-brief.md): why the share of problem loans fell even as their balance changed little.
+- [Great Britain Online Retail Sales](https://github.com/CatherineMuigai/great-britain-online-retail-sales): an Excel workbook that reconciles category changes to the published total.
 
-**Python · Data validation · Interactive dashboard**
-
-How did Kenya meet growing electricity demand? The dashboard compares domestic generation and net imports across 26 years. The analysis explains why net imports accounted for about **30% of the increase** in implied demand from 2020 to 2025 and about **9% of total implied demand** in 2025. [Read the analysis](https://github.com/CatherineMuigai/kenya-electricity-mix/blob/main/reports/brief.md)
-
-### [Kenya Bank Loan Quality](https://github.com/CatherineMuigai/kenya-bank-loan-quality)
-
-**Python · Financial analysis · Source reconciliation**
-
-Why did the share of problem loans fall when their balance hardly changed? The case uses Central Bank of Kenya data for 39 institutions. It traces the drop from **17.13% to 16.03%** and documents a difference between two published totals. [Read the credit-quality brief](https://github.com/CatherineMuigai/kenya-bank-loan-quality/blob/main/analysis/credit-quality-brief.md)
-
-## More projects
-
-- **Excel and retail reporting.** An editable workbook that reconciles category changes to the published total. [Great Britain Online Retail Sales](https://github.com/CatherineMuigai/great-britain-online-retail-sales)
-- **Python and Streamlit.** Kenya’s headline inflation and 13 spending divisions, with an example of why published rounding matters. [Kenya Inflation Tracker](https://github.com/CatherineMuigai/kenya-inflation-tracker)
-- **Support operations and SQL.** A simulated ISP case on restoration, ticket closure and overdue promises to customers. [ISP Support Operations](https://github.com/CatherineMuigai/isp-support-ops)
-
-[Connect on LinkedIn](https://www.linkedin.com/in/catherine-m-3363943b5/)
+These portfolio studies use public or simulated data, separate from my employment.
